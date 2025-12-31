@@ -1,0 +1,10 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "settings": "Settings",
+    "language": "Language",
+    "or": "or",
+    "continueWith": "continue with",
+    "save": "Save"
+  }
+}
